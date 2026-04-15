@@ -1,0 +1,89 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+}
+
+.pantalla-uno,
+.pantalla-dos {
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+.pantalla-uno {
+    background-image: url(7un.jpg);
+}
+
+.pantalla-dos {
+    background-image: url(tor.jpg);
+}
+
+/* FLEXBOX: sirve para organizar elementos en fila o columna fácilmente */
+.carrucel {
+    display: flex; /* coloca los elementos hijos en una fila horizontal */
+    overflow: auto;
+}
+
+.carrucel:hover {
+    transform: translateY(-15px);
+}
+
+img {
+    width: 200px;
+    height: 200px;
+    border-radius: 20%;
+    object-fit: cover;
+}
+
+p {
+    color: white;
+
+    /* FLEXBOX: centra y distribuye el texto */
+    display: flex; /* activa flexbox */
+    justify-content: space-around; /* separa los elementos con espacio */
+    align-items: center; /* centra verticalmente */
+}
+
+h1 {
+    color: white;
+
+    /* FLEXBOX: centra el título */
+    display: flex;
+    justify-content: center; /* centra horizontal */
+    align-items: center; /* centra vertical */
+}
+
+/* FLEXBOX: organiza los personajes en fila */
+.personajes {
+    display: flex; /* pone las tarjetas una al lado de otra */
+    justify-content: center; /* centra todo */
+    gap: 20px; /* espacio entre elementos */
+    height: 500px;
+    width: 100%;
+}
+
+.primera-1 {
+    display: flex; /* activa flex */
+    align-items: flex-start; /* alinea arriba */
+}
+
+.segunda-2 {
+    display: flex;
+    align-self: flex-end; /* se posiciona abajo dentro del contenedor */
+}
+
+.tercera-3 {
+    margin-left: auto; /* empuja el elemento hacia la derecha */
+}
+
+/* GRID: sirve para crear estructuras tipo tabla (filas y columnas) */
+.conctenedor {
+    display: grid; /* activa CSS Grid */
+    grid-template-columns: 200px; /* crea una columna de 200px */
+    grid-row: auto;
+}
+
+.carrucel:hover {
+    transition: 0.3s;
+}
